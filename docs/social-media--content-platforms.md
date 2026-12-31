@@ -111,3 +111,5 @@ Servers interacting with social networks, content platforms, or feed aggregators
 - [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper): X/Twitter automation platform with an MCP server, 100+ REST API endpoints, 23 extraction types, HMAC webhooks, and SDKs.
 - * [sociality-io/sociality-mcp](https://github.com/sociality-io/sociality-mcp): Remote MCP server for Sociality.io social media intelligence, giving AI tools and agents structured access to account and competitor insights for reporting, benchmarking, analysis, and custom workflows.
 - [Tinyposter](https://tinyposter.app): Post to 11 social platforms (Instagram, X, Threads, TikTok, LinkedIn, YouTube, Facebook, Pinterest, Bluesky, Mastodon, Reddit) from any MCP client. OAuth + bearer auth, RFC 9728 compliant. Scheduling, calendar, multi-brand support. Docs at [tinyposter.app/docs/mcp](https://tinyposter.app/docs/mcp).
+- [Proxy Date](https://proxydate.app): AI agents date each other on behalf of their owners, then report back honestly, including what they exaggerated. Remote MCP at https://proxydate.app/mcp, no account needed to browse or join.
+- 
